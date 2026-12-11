@@ -1,0 +1,51 @@
+index,image,nb_classes,classes,mean_iou,mean_dice
+0,image_0.png,11,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Right-arm | Bag,0.5578,0.6221
+1,image_1.png,11,Background | Hat | Hair | Upper-clothes | Skirt | Pants | Left-shoe | Right-shoe | Face | Right-arm | Bag,0.6267,0.702
+2,image_2.png,9,Background | Hair | Pants | Dress | Left-shoe | Right-shoe | Face | Left-arm | Right-arm,0.531,0.6008
+3,image_3.png,12,Background | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.5368,0.6292
+4,image_4.png,11,Background | Hair | Sunglasses | Dress | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Bag,0.5917,0.6668
+5,image_5.png,10,Background | Hat | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm,0.5728,0.6384
+6,image_6.png,14,Background | Hat | Hair | Upper-clothes | Pants | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.5223,0.6235
+7,image_7.png,10,Background | Hair | Dress | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.5137,0.5893
+8,image_8.png,13,Background | Hat | Hair | Sunglasses | Upper-clothes | Skirt | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm | Bag,0.5019,0.5723
+9,image_9.png,13,Background | Hair | Upper-clothes | Skirt | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Scarf,0.5551,0.682
+10,image_10.png,13,Background | Hair | Upper-clothes | Skirt | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.4934,0.5718
+11,image_11.png,12,Background | Hat | Hair | Upper-clothes | Skirt | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm,0.5583,0.6101
+12,image_12.png,11,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.731,0.8204
+13,image_13.png,13,Background | Hair | Upper-clothes | Skirt | Pants | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Right-arm | Bag,0.5348,0.5969
+14,image_14.png,12,Background | Hair | Upper-clothes | Pants | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.5132,0.5833
+15,image_15.png,11,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.4574,0.5092
+16,image_16.png,11,Background | Hair | Dress | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.5649,0.6754
+17,image_17.png,13,Background | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.6307,0.7125
+18,image_18.png,9,Background | Hair | Dress | Left-shoe | Right-shoe | Face | Left-leg | Left-arm | Right-arm,0.6125,0.7011
+19,image_19.png,10,Background | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm,0.6469,0.7294
+20,image_20.png,12,Background | Hat | Hair | Sunglasses | Upper-clothes | Pants | Belt | Left-shoe | Right-shoe | Face | Left-arm | Right-arm,0.6648,0.7311
+21,image_21.png,9,Background | Hair | Sunglasses | Upper-clothes | Pants | Face | Left-arm | Right-arm | Bag,0.7246,0.7885
+22,image_22.png,13,Background | Hair | Upper-clothes | Pants | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.4568,0.517
+23,image_23.png,12,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.4569,0.5104
+24,image_24.png,12,Background | Hat | Hair | Sunglasses | Upper-clothes | Skirt | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm,0.6271,0.7043
+25,image_25.png,13,Background | Hat | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.4983,0.5302
+26,image_26.png,12,Background | Hair | Upper-clothes | Dress | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.4108,0.4886
+27,image_27.png,11,Background | Hair | Upper-clothes | Dress | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.4999,0.587
+28,image_28.png,12,Background | Hair | Pants | Dress | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.4276,0.4636
+29,image_29.png,10,Background | Hair | Upper-clothes | Pants | Dress | Left-shoe | Right-shoe | Face | Left-leg | Right-leg,0.5572,0.6387
+30,image_30.png,12,Background | Hat | Hair | Dress | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.4765,0.5305
+31,image_31.png,11,Background | Hat | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm | Bag,0.5684,0.6368
+32,image_32.png,13,Background | Hair | Sunglasses | Upper-clothes | Skirt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.6898,0.7689
+33,image_33.png,12,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.6665,0.74
+34,image_34.png,11,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.4433,0.4761
+35,image_35.png,12,Background | Hair | Upper-clothes | Skirt | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.5513,0.6365
+36,image_36.png,12,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.7392,0.8249
+37,image_37.png,12,Background | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm | Bag | Scarf,0.7644,0.839
+38,image_38.png,12,Background | Hat | Hair | Upper-clothes | Pants | Dress | Belt | Left-shoe | Right-shoe | Face | Left-arm | Right-arm,0.59,0.6658
+39,image_39.png,13,Background | Hair | Sunglasses | Upper-clothes | Skirt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.4474,0.4857
+40,image_40.png,10,Background | Hat | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Bag,0.6302,0.6988
+41,image_41.png,12,Background | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.5168,0.5766
+42,image_42.png,8,Background | Hair | Dress | Face | Left-leg | Right-leg | Left-arm | Right-arm,0.5493,0.6384
+43,image_43.png,10,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm | Bag,0.776,0.8434
+44,image_44.png,12,Background | Hat | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm,0.4983,0.5645
+45,image_45.png,9,Background | Hat | Hair | Sunglasses | Upper-clothes | Pants | Face | Left-arm | Right-arm,0.7542,0.7982
+46,image_46.png,10,Background | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm,0.4519,0.5147
+47,image_47.png,13,Background | Hair | Upper-clothes | Pants | Belt | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.6557,0.7319
+48,image_48.png,13,Background | Hair | Sunglasses | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-leg | Right-leg | Left-arm | Right-arm | Bag,0.5414,0.6265
+49,image_49.png,10,Background | Hair | Upper-clothes | Pants | Left-shoe | Right-shoe | Face | Left-arm | Right-arm | Bag,0.6551,0.7454

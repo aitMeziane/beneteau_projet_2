@@ -1,0 +1,25 @@
+{
+  "nb_images_traitees": 50,
+  "frequence_classes_nb_images": {
+    "Background": 50,
+    "Hair": 50,
+    "Face": 50,
+    "Left-shoe": 47,
+    "Right-shoe": 47,
+    "Left-arm": 46,
+    "Right-arm": 45,
+    "Upper-clothes": 42,
+    "Pants": 37,
+    "Left-leg": 34,
+    "Right-leg": 33,
+    "Bag": 26,
+    "Sunglasses": 16,
+    "Hat": 14,
+    "Dress": 12,
+    "Belt": 11,
+    "Skirt": 10,
+    "Scarf": 2
+  },
+  "moyenne_iou_globale": 0.5709,
+  "moyenne_dice_globale": 0.6428
+}
